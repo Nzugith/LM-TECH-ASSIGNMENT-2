@@ -1,0 +1,336 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.initaildiv ul {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    list-style: none;
+    gap: 10px;
+}
+
+.initaildiv a {
+    color: white;
+    cursor: pointer;
+}
+
+body {
+    background-color: rgba(11, 11, 11, 0.89);
+    height: 90vh;
+
+}
+
+
+
+.profile {
+    width: 30px;
+    height: 30px;
+    background: orange;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(67, 87, 105, 0.564);
+    height: 60px;
+    width: 100%;
+    margin-top: 20px;
+
+}
+
+.divone {
+    background-color: rgb(0, 14, 43);
+    width: 70%;
+    height: 40px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.navone ul {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    list-style: none;
+    gap: 10px;
+}
+
+.navone a {
+    color: white;
+}
+
+li input {
+    background-color: rgb(0, 14, 43);
+    border-style: none;
+    color: white;
+
+}
+
+li input::placeholder {
+    color: white;
+}
+
+
+
+
+.navtwo ul {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    list-style: none;
+    gap: 10px;
+}
+
+.navthree ul {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    list-style: none;
+    gap: 10px;
+
+}
+
+
+/*.navigatoin {
+    margin-top: 12px;
+    margin-left: 1070px;
+    display: flex;
+    flex-direction: row;
+    justify-self: left;
+}*/
+
+.navigation ul {
+
+
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    list-style: none;
+    color: white;
+    gap: 15px;
+    margin-top: 12px;
+    margin-right: 10px;
+
+
+
+}
+
+.profile2 a {
+    width: 30px;
+    height: 30px;
+    background: orange;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.img {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.searchbar {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.searchbar .searchchildone {
+    background-color: rgb(63, 63, 65);
+    width: 50%;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.searchchildone {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.searchchildone .searchchildtwo ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    color: white;
+    padding: 20px 20px;
+    gap: 12px;
+}
+
+.btn {
+    background: none;
+    border: none;
+    outline: none;
+    border: 2px solid white;
+    padding: 3px 8px;
+    border-radius: 16px;
+    color: white;
+
+
+}
+
+li .btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    color: white;
+}
+
+
+
+
+
+
+.searchchildone .searchchild2 ul {
+    display: flex;
+
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    padding: 20px 20px;
+    color: white;
+    gap: 20px;
+    flex: 30px;
+}
+
+.input input {
+    background-color: rgb(63, 63, 65);
+    border-style: none;
+
+}
+
+/*.searchchildtwo {
+    display: flex;
+    flex-direction: row;
+}*/
+
+
+.button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 25px;
+    gap: 10px;
+}
+
+.button input {
+    background-color: rgb(45, 45, 47);
+    border-radius: 8px;
+    border-style: none;
+    width: 170px;
+    height: 30px;
+
+
+}
+
+.myinput::placeholder {
+    color: white;
+}
+
+.myinput::placeholder {
+    color: white;
+}
+
+.text {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 50px;
+
+}
+
+.span {
+    color: rgba(167, 219, 251, 0.957);
+}
+
+footer {
+    background-color: rgb(27, 23, 23);
+    width: 100%;
+    height: 90px;
+    margin-top: 15vh;
+}
+
+.footer {
+    color: white;
+    padding-left: 17px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.line {
+    border: none;
+    height: 2px;
+    background-color: rgb(50, 50, 61);
+}
+
+.parent {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    margin-top: 10px;
+}
+
+.baseone ul {
+
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 22px;
+    padding-left: 20px;
+
+}
+
+.basetwo ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 6px;
+
+}
+
+
+
+
+
+
+
+
+
+.basethree ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 22px;
+    padding-right: 22px;
+
+}
